@@ -1,0 +1,3 @@
+# Brave Network
+
+독립적인 `stellar-core` 기반 network. 뭔가 decentralized 모델 같은데 centralized 모델 같은 느낌은 뭐지...
