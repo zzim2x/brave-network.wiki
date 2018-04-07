@@ -30,6 +30,8 @@ https://gist.github.com/zzim2x/8262d107bc0f6f110bbc94151d09f89e
 
 ## transaction 은 어떻게 하나. 살펴 볼 필요가 있겠음.
 
+TODO: 
+
 ## 제거
 
 미리 생성했던 named volume 까지 제거
