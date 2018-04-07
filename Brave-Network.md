@@ -26,6 +26,8 @@ docker-compose up
 
 ## 결과
 
+https://gist.github.com/zzim2x/8262d107bc0f6f110bbc94151d09f89e
+
 작성 중
 
 ## 제거
