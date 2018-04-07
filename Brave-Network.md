@@ -24,6 +24,10 @@ cd brave-network/brave/docker-compose
 docker-compose up
 ```
 
+## 결과
+
+작성 중
+
 ## 제거
 
 미리 생성했던 named volume 까지 제거
