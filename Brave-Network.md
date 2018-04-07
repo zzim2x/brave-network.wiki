@@ -1,3 +1,16 @@
 # Brave Network
 
-독립적인 `stellar-core` 기반 network. 뭔가 decentralized 모델 같은데 centralized 모델 같은 느낌은 뭐지...
+독립적인 **stellar** 네트워크. decentralized 하게 보이면서 centralized 같이 보이는 이유는
+
+
+## 준비
+
+필요한 validator 노드 숫자 만큼 아래 명령을 실행합니다.
+
+```bash
+stellar-core --genseed
+stellar-core --convertid <genseed OUTPUT>
+```
+
+위 아웃풋을 토대로 **core.env** 환경변수를 세팅해줍니다.
+
