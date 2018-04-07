@@ -7,10 +7,18 @@
 
 필요한 validator 노드 숫자 만큼 아래 명령을 실행합니다.
 
-```bash
+```shell
 stellar-core --genseed
 stellar-core --convertid <genseed OUTPUT>
 ```
 
 위 아웃풋을 토대로 **core.env** 환경변수를 세팅해줍니다.
 
+
+## 제거
+
+미리 생성했던 named volume 까지 제거
+
+```shell
+docker-compose down -v
+```
