@@ -28,6 +28,10 @@ docker-compose up
 
 https://gist.github.com/zzim2x/8262d107bc0f6f110bbc94151d09f89e
 
+## stellar-core/history 모듈 살펴봐야 할 듯.
+
+TODO:
+
 ## transaction 은 어떻게 하나. 살펴 볼 필요가 있겠음.
 
 TODO: 
