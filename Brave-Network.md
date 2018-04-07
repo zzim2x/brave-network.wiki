@@ -14,6 +14,15 @@ stellar-core --convertid <genseed OUTPUT>
 
 위 아웃풋을 토대로 **core.env** 환경변수를 세팅해줍니다.
 
+## 실행
+
+```shell
+
+git clone https://github.com/zzim2x/brave-network.git
+cd brave-network/brave/docker-compose
+
+docker-compose up
+```
 
 ## 제거
 
