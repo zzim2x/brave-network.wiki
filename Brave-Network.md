@@ -1,6 +1,6 @@
 # Brave Network
 
-독립적인 **stellar** 네트워크. decentralized 하게 보이면서 centralized 같이 보이는 이유는
+독립적인 **stellar** 네트워크. decentralized 하게 보이면서 centralized 같이 보이는 이유는 뭘까
 
 
 ## 준비
