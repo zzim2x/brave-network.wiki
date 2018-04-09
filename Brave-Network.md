@@ -8,8 +8,12 @@
 필요한 validator 노드 숫자 만큼 아래 명령을 실행합니다.
 
 ```shell
-stellar-core --genseed
-stellar-core --convertid <genseed OUTPUT>
+go get github.com/zzim2x/brave-network
+cd $GOPATH/src/github.com/zzim2x/brave-network/cli
+make dep brave
+
+bin/brave keypair generate
+bin/brave keypair parse --seed=<SEED>
 ```
 
 위 아웃풋을 토대로 **core.env** 환경변수를 세팅해줍니다. `NODE_SEED`, `NODE_NAMES` 값에 주입
@@ -28,13 +32,20 @@ docker-compose up
 
 https://gist.github.com/zzim2x/8262d107bc0f6f110bbc94151d09f89e
 
-## stellar-core/history 모듈 살펴봐야 할 듯.
+## fund
 
-TODO:
+```
+$ bin/brave transaction fund --seed <SEED> --address <ADDRESS> --amount 1000
+```
 
-## transaction 은 어떻게 하나. 살펴 볼 필요가 있겠음.
+## balance
 
-TODO: 
+```
+$ bin/brave account balance --alias root
+My account address: GBADF6QQKKMM7A5N26VXJQGBYTXPWMURJVUXZ4VEHIROJJS2Q22ONK3E
+type: native balance: 99999987137.9989300
+```
+
 
 ## 제거
 
